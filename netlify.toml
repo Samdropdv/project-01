@@ -1,14 +1,7 @@
 [build]
-  command = "npm run build:netlify"
-  publish = "dist/public"
+  publish = "public"
 
-[build.environment]
-  NODE_VERSION = "20"
-  DEPLOY_TARGET = "netlify"
-
-# SPA fallback — any unmatched URL serves index.html so client-side routes
-# (TanStack Router) resolve on direct hits / refresh. Nitro's netlify preset
-# also wires SSR via Netlify Functions automatically when present.
+# SPA fallback — any unmatched URL serves index.html so client-side routes resolve on direct hits / refresh.
 [[redirects]]
   from = "/*"
   to = "/index.html"
